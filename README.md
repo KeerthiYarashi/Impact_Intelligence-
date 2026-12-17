@@ -159,6 +159,4 @@ npm test
 
 ---
 
-## Author
 
-Built by **Keerthi Yarashi** ([GitHub](https://github.com/KeerthiYarashi)).
