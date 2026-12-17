@@ -159,12 +159,6 @@ npm test
 
 ---
 
-## Team 11 — Dayananda Sagar College of Engineering (CSE-ICB)
+## Author
 
-Built as a B.E. Mini-Project under the guidance of **Prof. Priyanka A** (Assistant Professor, Dept. of CSE — IoT & Cybersecurity Including Blockchain Technology):
-
-- **Keerthi Yarashi** (`1DS24IC026`) — Graph & AI Developer (Team Lead)
-- **Madhusudhan Reddy K** (`1DS24IC030`) — Backend Developer
-- **Asra Khanum S** (`1DS24IC011`) — Requirement Analyst & SRS Lead
-- **Gangireddy Vigneswar Reddy** (`1DS24IC019`) — Testing & QA Engineer
-- **Prathiksha I S** (`1DS24IC043`) — Frontend Developer
+Built by **Keerthi Yarashi** ([GitHub](https://github.com/KeerthiYarashi)).
